@@ -75,19 +75,23 @@ export default function BookParcelPage() {
                 <p>Enter destination and parcel details.</p>
               </div>
             </div>
+            <label>
+              Destination city
+              <div className="input-wrap">
+                <span>⌖</span>
+                <input
+                  value={destinationCity}
+                  onChange={(event) => setDestinationCity(event.target.value)}
+                  placeholder="e.g. Chennai"
+                  required
+                />
+              </div>
+            </label>
+            <div className="form-section">
+              <div className="section-number">03</div>
+              <div><h3>Parcel details</h3><p>Set weight and preferred service level.</p></div>
+            </div>
             <div className="field-grid">
-              <label>
-                Destination city
-                <div className="input-wrap">
-                  <span>⌖</span>
-                  <input
-                    value={destinationCity}
-                    onChange={(event) => setDestinationCity(event.target.value)}
-                    placeholder="e.g. Chennai"
-                    required
-                  />
-                </div>
-              </label>
               <label>
                 Weight (kg)
                 <div className="input-wrap">

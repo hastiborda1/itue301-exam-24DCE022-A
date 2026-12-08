@@ -1,9 +1,9 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
 
-:root { font-family: Inter, system-ui, sans-serif; color: #dfeaff; background: #07111f; font-synthesis: none; text-rendering: optimizeLegibility; --navy:#07111f; --panel:#0d1a2b; --panel-2:#101f33; --blue:#2979ff; --mint:#39f5b0; --text:#edf4ff; --muted:#8f9daf; --border:rgba(150,180,220,.12); }
+:root { font-family: Inter, system-ui, sans-serif; color: #334e68; background: #f4f8fc; font-synthesis: none; text-rendering: optimizeLegibility; --navy:#071629; --panel:#ffffff; --panel-2:#ffffff; --blue:#2563eb; --electric:#38bdf8; --mint:#10b981; --text:#102a43; --muted:#486581; --border:#dce6f1; }
 * { box-sizing:border-box; }
-html { min-width:320px; background:var(--navy); }
-body { margin:0; min-width:320px; min-height:100vh; background:radial-gradient(circle at 75% 0%,rgba(41,121,255,.09),transparent 28%),linear-gradient(135deg,#07111f,#091525 70%,#07111f); }
+html { min-width:320px; background:#f4f8fc; }
+body { margin:0; min-width:320px; min-height:100vh; background:#f4f8fc; }
 button,input,select { font:inherit; }
 button,a,select { -webkit-tap-highlight-color:transparent; }
 button { cursor:pointer; }
